@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #f4f4f4;
+  color: #111;
+}
+
+header {
+  text-align: center;
+  padding: 30px 20px;
+  background: #1500ff;
+  border-bottom: 4px solid #0000cc;
+}
+
+.logo {
+  width: 130px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+h1 {
+  margin: 10px 0 5px;
+  font-size: 36px;
+}
+
+header p {
+  font-size: 18px;
+  margin: 5px 0 20px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+section {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 1px solid #ddd;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+#info1 {
+  margin: 0;
+  font-size: 14px;
+}
+
+#info2 {
+  margin: 0;
+  font-size: 10px;
+}
